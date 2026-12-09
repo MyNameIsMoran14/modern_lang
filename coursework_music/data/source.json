@@ -1,0 +1,35 @@
+{
+  "dataset": "Yambda-50M",
+  "publisher": "Yandex",
+  "revision": "4dcfdd370180347ac75f6ece07d76cac196e3da4",
+  "source": "https://huggingface.co/datasets/yandex/yambda",
+  "download_date": "2026-11-27",
+  "license": "Apache-2.0",
+  "scope": "Complete four reaction tables; listening events and audio embeddings are not downloaded.",
+  "files": [
+    {
+      "file": "likes.parquet",
+      "url": "https://huggingface.co/datasets/yandex/yambda/resolve/4dcfdd370180347ac75f6ece07d76cac196e3da4/flat/50m/likes.parquet",
+      "bytes": 7180817,
+      "sha256": "694087077dbacfcc1d22a5ca85cc6bd8ab182361933406e60500624c6a422bc4"
+    },
+    {
+      "file": "dislikes.parquet",
+      "url": "https://huggingface.co/datasets/yandex/yambda/resolve/4dcfdd370180347ac75f6ece07d76cac196e3da4/flat/50m/dislikes.parquet",
+      "bytes": 990007,
+      "sha256": "64f240a6d62b8acdfa6efae660a54d10ebc64f9f2f0aeeef8e6bb0dbe7dc2802"
+    },
+    {
+      "file": "unlikes.parquet",
+      "url": "https://huggingface.co/datasets/yandex/yambda/resolve/4dcfdd370180347ac75f6ece07d76cac196e3da4/flat/50m/unlikes.parquet",
+      "bytes": 2182377,
+      "sha256": "532213992934de765874691ac145324078e61987df26c88e1d671d23f8853180"
+    },
+    {
+      "file": "undislikes.parquet",
+      "url": "https://huggingface.co/datasets/yandex/yambda/resolve/4dcfdd370180347ac75f6ece07d76cac196e3da4/flat/50m/undislikes.parquet",
+      "bytes": 180725,
+      "sha256": "8cdbcf6e7e79491d560637057ba8ac078dd1610a3fab15442b6f12e45069ef85"
+    }
+  ]
+}
