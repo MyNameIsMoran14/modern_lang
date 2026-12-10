@@ -1,0 +1,6 @@
+FMA: A Dataset For Music Analysis
+Michaël Defferrard, Kirell Benzi, Pierre Vandergheynst, Xavier Bresson. ISMIR 2017.
+https://github.com/mdeff/fma
+https://arxiv.org/abs/1612.01840
+Metadata: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes: joined track metadata and Echonest features; selected 5 genres and 200 tracks per genre; reduced columns and rounded CSV feature representation to 10 significant digits.
